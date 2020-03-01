@@ -1,4 +1,4 @@
-grbl-teensy-4 is a motion controller based on the GRBL/HAL Teensy 4 (imrx1062) port. 
+grbl-teensy-4 is a motion controller based on the GRBL/HAL Teensy 4 (imxrt1062) port. 
 
 Current Status:
 
